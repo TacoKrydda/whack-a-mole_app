@@ -1,0 +1,22 @@
+@use "../../styles/variables" as *;
+
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+  padding: 1rem 1.5rem;
+  border-radius: 999px;
+  border: 2px solid $neon-cyan;
+  box-shadow: 0 0 15px $glow-cyan-medium;
+  background-color: $bg-overlay;
+  color: $text-primary;
+  font-size: 1.1rem;
+
+  &__hearts {
+    margin-left: 0.5rem;
+    color: $neon-pink;
+    letter-spacing: 2px;
+  }
+}
